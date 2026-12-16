@@ -79,65 +79,69 @@ Invited Handling Editor for [Frontiers in Political Science](https://www.frontie
 | 11 | China Economic Review |
 | 12 | Cogent Business & Management |
 | 13 | Cogent Economics & Finance |
-| 14 | Ecological Indicators |
-| 15 | Economic Analysis and Policy |
-| 16 | Economic Change and Restructuring |
-| 17 | Economic Modelling |
-| 18 | Economies |
-| 19 | Emerging Markets Finance and Trade |
-| 20 | Energy Efficiency |
-| 21 | Energy Sources, Part B: Economics, Planning, and Policy |
-| 22 | Energy Strategy Reviews |
-| 23 | Environment, Development and Sustainability |
-| 24 | Environmental Development |
-| 25 | Environmental Engineering and Management Journal |
-| 26 | Environmental Management: Economics and Policy |
-| 27 | Environmental Science & Policy |
-| 28 | Finance Research Letters |
-| 29 | Frontiers in Environmental Science |
-| 30 | Frontiers in Political Science |
-| 31 | Frontiers in Sustainable Food Systems |
-| 32 | Frontiers of Agricultural Science and Engineering |
-| 33 | GIScience & Remote Sensing |
-| 34 | Global Economics Research |
-| 35 | Habitat International |
-| 36 | Humanities and Social Sciences Communications |
-| 37 | International Journal of Emerging Markets |
-| 38 | International Journal of Energy Research |
-| 39 | International Journal of Systematic Innovation |
-| 40 | International Journal of Urban Sciences |
-| 41 | International Review of Economics and Finance |
-| 42 | International Review of Financial Analysis |
-| 43 | Journal of Architectural and Planning Research |
-| 44 | Journal of Asian and African Studies |
-| 45 | Journal of Computational Methods in Science and Engineering |
-| 46 | Journal of East European Management Studies |
-| 47 | Journal of Public Policy |
-| 48 | Journal of Sustainable Tourism |
-| 49 | Journal of the Asia Pacific Economy |
-| 50 | Journal of Urban Management |
-| 51 | Journal of Urban Planning and Development |
-| 52 | Journal of Urban Technology |
-| 53 | Natural Resources Forum |
-| 54 | Open Research Europe |
-| 55 | Planning Practice & Research |
-| 56 | PLOS ONE |
-| 57 | Post-Communist Economies |
-| 58 | Renewable Energy and Power Quality Journal |
-| 59 | Review of Development Economics |
-| 60 | SAGE Open |
-| 61 | Social Sciences & Humanities Open |
-| 62 | Spatial Economic Analysis |
-| 63 | Sustainability |
-| 64 | Sustainable Cities and Society |
-| 65 | Sustainable Development |
-| 66 | Sustainable Futures |
-| 67 | systems |
-| 68 | Technological Forecasting & Social Change |
-| 69 | Technology Analysis & Strategic Management |
-| 70 | Telecommunications Policy |
-| 71 | Transportation Research Part E |
-| 72 | Urban Science |
+| 14 | Ecological Economics and Management |
+| 15 | Ecological Indicators |
+| 16 | Economic Analysis and Policy |
+| 17 | Economic Change and Restructuring |
+| 18 | Economic Modelling |
+| 19 | Economies |
+| 20 | Emerging Markets Finance and Trade |
+| 21 | Energy Efficiency |
+| 22 | Energy Sources, Part B: Economics, Planning, and Policy |
+| 23 | Energy Strategy Reviews |
+| 24 | Environment, Development and Sustainability |
+| 25 | Environmental Development |
+| 26 | Environmental Engineering and Management Journal |
+| 27 | Environmental Management: Economics and Policy |
+| 28 | Environmental Science & Policy |
+| 29 | Finance Research Letters |
+| 30 | Frontiers in Environmental Science |
+| 31 | Frontiers in Political Science |
+| 32 | Frontiers in Sustainable Food Systems |
+| 33 | Frontiers of Agricultural Science and Engineering |
+| 34 | GIScience & Remote Sensing |
+| 35 | Global Economics Research |
+| 36 | Habitat International |
+| 37 | Heliyon |
+| 38 | Humanities and Social Sciences Communications |
+| 39 | International Journal of Emerging Markets |
+| 40 | International Journal of Energy Research |
+| 41 | International Journal of Systematic Innovation |
+| 42 | International Journal of Urban Sciences |
+| 43 | International Review of Economics and Finance |
+| 44 | International Review of Financial Analysis |
+| 45 | Journal of Architectural and Planning Research |
+| 46 | Journal of Asian and African Studies |
+| 47 | Journal of Computational Methods in Science and Engineering |
+| 48 | Journal of East European Management Studies |
+| 49 | Journal of High Technology Management Research |
+| 50 | Journal of Open Innovation: Technology, Market, and Complexity |
+| 51 | Journal of Public Policy |
+| 52 | Journal of Sustainable Tourism |
+| 53 | Journal of the Asia Pacific Economy |
+| 54 | Journal of Urban Management |
+| 55 | Journal of Urban Planning and Development |
+| 56 | Journal of Urban Technology |
+| 57 | Natural Resources Forum |
+| 58 | Open Research Europe |
+| 59 | Planning Practice & Research |
+| 60 | PLOS ONE |
+| 61 | Post-Communist Economies |
+| 62 | Renewable Energy and Power Quality Journal |
+| 63 | Review of Development Economics |
+| 64 | SAGE Open |
+| 65 | Social Sciences & Humanities Open |
+| 66 | Spatial Economic Analysis |
+| 67 | Sustainability |
+| 68 | Sustainable Cities and Society |
+| 69 | Sustainable Development |
+| 70 | Sustainable Futures |
+| 71 | systems |
+| 72 | Technological Forecasting & Social Change |
+| 73 | Technology Analysis & Strategic Management |
+| 74 | Telecommunications Policy |
+| 75 | Transportation Research Part E |
+| 76 | Urban Science |
 
 ## Contact
 
